@@ -28,7 +28,8 @@ https://drive.google.com/drive/folders/13xQoWz5UI0rZ1GfftVn-V2Lj4U1uOi_c?usp=dri
 
 ## 📊 Dashboard Preview
 
-<img width="1275" height="716" alt="image" src="https://github.com/user-attachments/assets/e5daeb0d-7fa4-4f41-8a88-fed83869fdf7" />
+<img width="1273" height="713" alt="image" src="https://github.com/user-attachments/assets/bfe38e47-3f92-49f1-bcce-191489ff3228" />
+
 
 (from page 1)
 
