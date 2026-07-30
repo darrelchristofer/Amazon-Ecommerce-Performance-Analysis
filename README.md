@@ -21,6 +21,7 @@ This project aims to identify the key factors that influence revenue, customer b
 
 This is a dataset that we can get through kaggle by the link below
 https://www.kaggle.com/datasets/sharmajicoder/amazon-e-commerce
+
 or access through Drive
 https://drive.google.com/drive/folders/13xQoWz5UI0rZ1GfftVn-V2Lj4U1uOi_c?usp=drive_link
 
