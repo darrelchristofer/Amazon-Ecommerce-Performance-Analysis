@@ -1,6 +1,10 @@
 # Amazon E-Commerce Performance & Sales Analysis
 
-An end-to-end data analytics portfolio project analyzing **1,000,000 Amazon e-commerce transactions**. This project includes data cleaning in Python and a business intelligence reporting in Power BI to evaluate global sales, product categories and discounting strategies from March 2024 through March 2026.
+An end-to-end e-commerce analytics portfolio project analyzing 1,000,000 Amazon transactions to evaluate global sales, product categories, and discounting strategies (March 2024 – March 2026).
+
+**Tools Used:** Python (pandas, NumPy), Power BI, Jupyter Notebook
+
+**Methods / Metrics:** Data Cleaning, Category Performance Analysis, Payment Method Analysis, Discount Analysis, Order Fulfillment Analysis, Dashboarding, Revenue, Order Volume, Return Rate, Customer Rating
 
 Access files through Google Drive: https://drive.google.com/drive/folders/13eXbHbP3ItiIySf_Mc2o_NebY3l6YFvS?usp=sharing
 
